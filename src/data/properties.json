@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1, "title": "Modern Downtown Loft", "price": 450000, "address": "123 Main St", "city": "San Francisco", "state": "CA", "zipcode": "94102", "latitude": 37.7749, "longitude": -122.4194, "bedrooms": 2, "bathrooms": 2, "sqft": 1200, "propertyType": "Apartment", "yearBuilt": 2015, "lotSize": null, "images": ["url1", "url2"], "description": "Beautiful loft with city views", "features": ["Hardwood Floors", "Parking", "Pet Friendly"]
+  },
+  {
+    "id": 2, "title": "Ocean View Condo", "price": 750000, "address": "456 Bay Ave", "city": "San Francisco", "state": "CA", "zipcode": "94133", "latitude": 37.8000, "longitude": -122.4100, "bedrooms": 3, "bathrooms": 2, "sqft": 1500, "propertyType": "Condo", "yearBuilt": 2018, "lotSize": null, "images": ["url3", "url4"], "description": "Spacious condo near the pier", "features": ["Balcony", "Gym"]
+  },
+  {
+    "id": 3, "title": "Victorian Charmer", "price": 1200000, "address": "789 Painted St", "city": "San Francisco", "state": "CA", "zipcode": "94117", "latitude": 37.7600, "longitude": -122.4300, "bedrooms": 4, "bathrooms": 3, "sqft": 2200, "propertyType": "House", "yearBuilt": 1900, "lotSize": 3000, "images": ["url5"], "description": "Classic SF Victorian architecture", "features": ["Garden", "Fireplace"]
+  },
+  {
+    "id": 4, "title": "SoMa Tech Studio", "price": 350000, "address": "101 Tech Ln", "city": "San Francisco", "state": "CA", "zipcode": "94103", "latitude": 37.7700, "longitude": -122.4000, "bedrooms": 1, "bathrooms": 1, "sqft": 600, "propertyType": "Apartment", "yearBuilt": 2020, "lotSize": null, "images": ["url6"], "description": "Minimalist studio for professionals", "features": ["Fiber Optic", "Rooftop Deck"]
+  },
+  {
+    "id": 5, "title": "Nob Hill Penthouse", "price": 2500000, "address": "555 Hill St", "city": "San Francisco", "state": "CA", "zipcode": "94109", "latitude": 37.7900, "longitude": -122.4200, "bedrooms": 3, "bathrooms": 3.5, "sqft": 3000, "propertyType": "Apartment", "yearBuilt": 2012, "lotSize": null, "images": ["url7"], "description": "Luxury living with panoramic views", "features": ["Private Elevator", "Wine Cellar"]
+  },
+  {
+    "id": 6, "title": "Mission District Flat", "price": 550000, "address": "222 Mission St", "city": "San Francisco", "state": "CA", "zipcode": "94110", "latitude": 37.7500, "longitude": -122.4150, "bedrooms": 2, "bathrooms": 1, "sqft": 950, "propertyType": "Apartment", "yearBuilt": 1925, "lotSize": null, "images": ["url8"], "description": "Bright flat in a vibrant area", "features": ["High Ceilings", "Eat-in Kitchen"]
+  },
+  {
+    "id": 7, "title": "Sunset District Home", "price": 950000, "address": "333 Sunset Dr", "city": "San Francisco", "state": "CA", "zipcode": "94122", "latitude": 37.7550, "longitude": -122.4800, "bedrooms": 3, "bathrooms": 2, "sqft": 1800, "propertyType": "House", "yearBuilt": 1950, "lotSize": 2500, "images": ["url9"], "description": "Family home near the park", "features": ["Garage", "Backyard"]
+  },
+  {
+    "id": 8, "title": "Presidio Terrace Estate", "price": 4500000, "address": "10 Presidio Ter", "city": "San Francisco", "state": "CA", "zipcode": "94118", "latitude": 37.7850, "longitude": -122.4600, "bedrooms": 6, "bathrooms": 5, "sqft": 5500, "propertyType": "House", "yearBuilt": 1915, "lotSize": 8000, "images": ["url10"], "description": "Prestigious estate with historic charm", "features": ["Library", "Gated Access"]
+  },
+  {
+    "id": 9, "title": "Dogpatch Industrial Loft", "price": 680000, "address": "444 Iron St", "city": "San Francisco", "state": "CA", "zipcode": "94107", "latitude": 37.7600, "longitude": -122.3900, "bedrooms": 2, "bathrooms": 2, "sqft": 1300, "propertyType": "Apartment", "yearBuilt": 2005, "lotSize": null, "images": ["url11"], "description": "Modern loft with exposed brick", "features": ["Tall Windows", "Bike Storage"]
+  },
+  {
+    "id": 10, "title": "Pacific Heights Mansion", "price": 8000000, "address": "2020 Broadway", "city": "San Francisco", "state": "CA", "zipcode": "94115", "latitude": 37.7950, "longitude": -122.4350, "bedrooms": 7, "bathrooms": 8, "sqft": 9000, "propertyType": "House", "yearBuilt": 1920, "lotSize": 12000, "images": ["url12"], "description": "Iconic mansion with Bay views", "features": ["Ballroom", "Staff Quarters"]
+  },
+  {
+    "id": 11, "title": "Hollywood Hills Villa", "price": 1850000, "address": "456 Sunset Blvd", "city": "Los Angeles", "state": "CA", "zipcode": "90028", "latitude": 34.0928, "longitude": -118.3287, "bedrooms": 4, "bathrooms": 4, "sqft": 3200, "propertyType": "House", "yearBuilt": 2010, "lotSize": 15000, "images": ["url13"], "description": "Villa with stunning city lights", "features": ["Infinity Pool", "Theater"]
+  },
+  {
+    "id": 12, "title": "Venice Beach Bungalow", "price": 950000, "address": "12 Ocean Front", "city": "Los Angeles", "state": "CA", "zipcode": "90291", "latitude": 33.9850, "longitude": -118.4700, "bedrooms": 2, "bathrooms": 1, "sqft": 1100, "propertyType": "House", "yearBuilt": 1945, "lotSize": 4000, "images": ["url14"], "description": "Cozy bungalow steps from the sand", "features": ["Surf Storage", "Patio"]
+  },
+  {
+    "id": 13, "title": "Silver Lake Modern", "price": 1100000, "address": "888 Lakeview Tr", "city": "Los Angeles", "state": "CA", "zipcode": "90039", "latitude": 34.0860, "longitude": -118.2700, "bedrooms": 3, "bathrooms": 2.5, "sqft": 2100, "propertyType": "House", "yearBuilt": 2018, "lotSize": 5000, "images": ["url15"], "description": "Contemporary design with views", "features": ["Solar Panels", "Smart Home"]
+  },
+  {
+    "id": 14, "title": "Downtown LA Loft", "price": 520000, "address": "500 Grand Ave", "city": "Los Angeles", "state": "CA", "zipcode": "90071", "latitude": 34.0500, "longitude": -118.2500, "bedrooms": 1, "bathrooms": 1, "sqft": 850, "propertyType": "Apartment", "yearBuilt": 1920, "lotSize": null, "images": ["url16"], "description": "Industrial loft in the heart of DTLA", "features": ["Roof Pool", "24/7 Security"]
+  },
+  {
+    "id": 15, "title": "Beverly Hills Estate", "price": 12000000, "address": "90210 Rodeo Dr", "city": "Los Angeles", "state": "CA", "zipcode": "90210", "latitude": 34.0736, "longitude": -118.4004, "bedrooms": 8, "bathrooms": 10, "sqft": 15000, "propertyType": "House", "yearBuilt": 2005, "lotSize": 43560, "images": ["url17"], "description": "World-class luxury and privacy", "features": ["Tennis Court", "Guest House"]
+  },
+  {
+    "id": 16, "title": "Santa Monica Apartment", "price": 850000, "address": "777 Wilshire Blvd", "city": "Los Angeles", "state": "CA", "zipcode": "90401", "latitude": 34.0194, "longitude": -118.4912, "bedrooms": 2, "bathrooms": 2, "sqft": 1400, "propertyType": "Apartment", "yearBuilt": 2016, "lotSize": null, "images": ["url18"], "description": "Modern apartment near the pier", "features": ["EV Charging", "Gym"]
+  },
+  {
+    "id": 17, "title": "Echo Park Cottage", "price": 650000, "address": "123 Echo Park Ave", "city": "Los Angeles", "state": "CA", "zipcode": "90026", "latitude": 34.0780, "longitude": -118.2600, "bedrooms": 2, "bathrooms": 1, "sqft": 900, "propertyType": "House", "yearBuilt": 1920, "lotSize": 3500, "images": ["url19"], "description": "Charming cottage with a deck", "features": ["Fruit Trees", "Office Space"]
+  },
+  {
+    "id": 18, "title": "Brentwood Condo", "price": 1350000, "address": "222 San Vicente Blvd", "city": "Los Angeles", "state": "CA", "zipcode": "90049", "latitude": 34.0500, "longitude": -118.4700, "bedrooms": 3, "bathrooms": 3, "sqft": 2400, "propertyType": "Condo", "yearBuilt": 2012, "lotSize": null, "images": ["url20"], "description": "Quiet luxury in Brentwood", "features": ["Concierge", "Hardwood Floors"]
+  },
+  {
+    "id": 19, "title": "Pasadena Craftsman", "price": 1100000, "address": "444 Orange Grove", "city": "Los Angeles", "state": "CA", "zipcode": "91101", "latitude": 34.1478, "longitude": -118.1445, "bedrooms": 4, "bathrooms": 3, "sqft": 2800, "propertyType": "House", "yearBuilt": 1912, "lotSize": 10000, "images": ["url21"], "description": "Beautifully restored historic home", "features": ["Porch", "Built-ins"]
+  },
+  {
+    "id": 20, "title": "Malibu Beach House", "price": 6500000, "address": "1 Pacific Coast Hwy", "city": "Los Angeles", "state": "CA", "zipcode": "90265", "latitude": 34.0259, "longitude": -118.7798, "bedrooms": 5, "bathrooms": 4, "sqft": 4000, "propertyType": "House", "yearBuilt": 1995, "lotSize": 20000, "images": ["url22"], "description": "Private beach access and ocean views", "features": ["Deck", "Hot Tub"]
+  },
+  {
+    "id": 21, "title": "Upper West Side Oasis", "price": 1500000, "address": "200 Central Park West", "city": "New York", "state": "NY", "zipcode": "10024", "latitude": 40.7812, "longitude": -73.9741, "bedrooms": 3, "bathrooms": 2, "sqft": 1800, "propertyType": "Apartment", "yearBuilt": 1930, "lotSize": null, "images": ["url23"], "description": "Classic pre-war charm near the park", "features": ["Doorman", "High Ceilings"]
+  },
+  {
+    "id": 22, "title": "Chelsea Loft", "price": 2200000, "address": "500 W 23rd St", "city": "New York", "state": "NY", "zipcode": "10011", "latitude": 40.7480, "longitude": -74.0020, "bedrooms": 2, "bathrooms": 2.5, "sqft": 2500, "propertyType": "Apartment", "yearBuilt": 1910, "lotSize": null, "images": ["url24"], "description": "Expansive loft in the Art District", "features": ["Exposed Brick", "Private Roof"]
+  },
+  {
+    "id": 23, "title": "Tribeca Luxury", "price": 5500000, "address": "15 Hudson St", "city": "New York", "state": "NY", "zipcode": "10013", "latitude": 40.7180, "longitude": -74.0080, "bedrooms": 4, "bathrooms": 4, "sqft": 3800, "propertyType": "Apartment", "yearBuilt": 2015, "lotSize": null, "images": ["url25"], "description": "Modern luxury in prime Tribeca", "features": ["Chef Kitchen", "Gym"]
+  },
+  {
+    "id": 24, "title": "Brooklyn Heights Brownstone", "price": 3800000, "address": "88 Pierrepont St", "city": "New York", "state": "NY", "zipcode": "11201", "latitude": 40.6950, "longitude": -73.9950, "bedrooms": 5, "bathrooms": 4, "sqft": 4500, "propertyType": "House", "yearBuilt": 1880, "lotSize": 2000, "images": ["url26"], "description": "Meticulously preserved brownstone", "features": ["Stoop", "Back Garden"]
+  },
+  {
+    "id": 25, "title": "Wall Street Studio", "price": 600000, "address": "10 Pine St", "city": "New York", "state": "NY", "zipcode": "10005", "latitude": 40.7070, "longitude": -74.0110, "bedrooms": 0, "bathrooms": 1, "sqft": 550, "propertyType": "Apartment", "yearBuilt": 2008, "lotSize": null, "images": ["url27"], "description": "Efficient living in the Financial District", "features": ["Laundry in Unit", "Lounge"]
+  },
+  {
+    "id": 26, "title": "West Village Studio", "price": 850000, "address": "12 Perry St", "city": "New York", "state": "NY", "zipcode": "10014", "latitude": 40.7350, "longitude": -74.0020, "bedrooms": 1, "bathrooms": 1, "sqft": 700, "propertyType": "Apartment", "yearBuilt": 1920, "lotSize": null, "images": ["url28"], "description": "Quiet studio on a tree-lined street", "features": ["Hardwood", "Dishwasher"]
+  },
+  {
+    "id": 27, "title": "Long Island City Condo", "price": 950000, "address": "2-01 50th Ave", "city": "New York", "state": "NY", "zipcode": "11101", "latitude": 40.7430, "longitude": -73.9580, "bedrooms": 2, "bathrooms": 2, "sqft": 1100, "propertyType": "Condo", "yearBuilt": 2019, "lotSize": null, "images": ["url29"], "description": "Contemporary condo with city views", "features": ["Balcony", "Pool"]
+  },
+  {
+    "id": 28, "title": "Harlem Townhouse", "price": 1800000, "address": "123 W 120th St", "city": "New York", "state": "NY", "zipcode": "10027", "latitude": 40.8050, "longitude": -73.9450, "bedrooms": 6, "bathrooms": 4, "sqft": 4000, "propertyType": "House", "yearBuilt": 1905, "lotSize": 1800, "images": ["url30"], "description": "Spacious townhouse with potential", "features": ["Original Detail", "Garden"]
+  },
+  {
+    "id": 29, "title": "Williamsburg Duplex", "price": 1600000, "address": "55 N 6th St", "city": "New York", "state": "NY", "zipcode": "11249", "latitude": 40.7180, "longitude": -73.9620, "bedrooms": 3, "bathrooms": 2.5, "sqft": 1900, "propertyType": "Condo", "yearBuilt": 2010, "lotSize": null, "images": ["url31"], "description": "Industrial chic duplex near the water", "features": ["Terrace", "Parking"]
+  },
+  {
+    "id": 30, "title": "Astoria Family Home", "price": 1200000, "address": "33-44 33rd St", "city": "New York", "state": "NY", "zipcode": "11106", "latitude": 40.7600, "longitude": -73.9250, "bedrooms": 4, "bathrooms": 3, "sqft": 2500, "propertyType": "House", "yearBuilt": 1960, "lotSize": 4000, "images": ["url32"], "description": "Quiet home in a great neighborhood", "features": ["Basement", "Garage"]
+  }
+]
