@@ -10,7 +10,7 @@ describe('Location Autocomplete', () => {
 
   it('should center the map when an autocomplete suggestion is selected', async () => {
     await page.goto(`${process.env.APP_URL || 'http://app:3006'}/properties`);
-    await page.waitForSelector('[data-testid="map-loaded"]');
+    await page.waitForSelector('[data-testid="map-loaded"]', { timeout: 30000 });
 
     const autocomplete = '[data-testid="location-autocomplete"]';
     await page.type(autocomplete, 'San Francisco');

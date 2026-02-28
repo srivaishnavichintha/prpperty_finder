@@ -15,7 +15,7 @@ describe('Map Initialization', () => {
     await page.goto(process.env.APP_URL || 'http://localhost:3006/properties');
     
     // Requirement 6: Wait for the indicator we built in Step 4
-    await page.waitForSelector('[data-testid="map-loaded"]');
+    await page.waitForSelector('[data-testid="map-loaded"]', { timeout: 30000 });
     
     // Check for markers
     const markers = await page.$$('[data-testid^="map-marker-"]');

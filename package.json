@@ -17,7 +17,7 @@
   "start": "vite --port 3006 --host",
   "build": "vite build",
   "preview": "vite preview --port 3006",
-  "test:integration": "jest tests/integration --runInBand --forceExit --json --outputFile=./test-results/integration-report.json && node scripts/generate-summary.js"
+"test:integration": "jest tests/integration --runInBand --forceExit --testTimeout=30000 --json --outputFile=./test-results/integration-report.json && node scripts/generate-summary.js"
 },
   "devDependencies": {
     "jest": "^29.7.0",

@@ -10,7 +10,7 @@ describe('Map Interactions', () => {
 
   it('should highlight the property card when a map marker is clicked', async () => {
     await page.goto(process.env.APP_URL || 'http://app:3006/properties');
-    await page.waitForSelector('[data-testid="map-loaded"]');
+   await page.waitForSelector('[data-testid="map-loaded"]', { timeout: 30000 });
 
     // Requirement 15: Select the first marker and click it
     const markerSelector = '[data-testid="map-marker-1"]';

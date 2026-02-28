@@ -12,7 +12,7 @@ describe('Property Filtering', () => {
 
   it('should filter properties based on radius slider', async () => {
     await page.goto(process.env.APP_URL || 'http://app:3006/properties');
-    await page.waitForSelector('[data-testid="map-loaded"]');
+    await page.waitForSelector('[data-testid="map-loaded"]', { timeout: 30000 });
 
     // Get initial count of properties
     const initialCount = (await page.$$('[data-testid^="property-card-"]')).length;

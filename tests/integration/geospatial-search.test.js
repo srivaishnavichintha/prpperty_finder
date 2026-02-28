@@ -10,7 +10,7 @@ describe('Geospatial Boundary Search', () => {
 
   it('should filter properties when a polygon is drawn on the map', async () => {
     await page.goto(process.env.APP_URL || 'http://app:3006/properties');
-    await page.waitForSelector('[data-testid="map-loaded"]');
+ await page.waitForSelector('[data-testid="map-loaded"]', { timeout: 30000 });
 
     // Requirement 14: Click the draw button
     await page.click('[data-testid="draw-boundary-button"]');

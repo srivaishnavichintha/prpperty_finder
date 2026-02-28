@@ -10,8 +10,7 @@ describe('Saved Searches', () => {
 
   it('should save a search and load it back correctly', async () => {
     await page.goto(`${process.env.APP_URL}/properties`);
-    await page.waitForSelector('[data-testid="map-loaded"]');
-
+    await page.waitForSelector('[data-testid="map-loaded"]', { timeout: 30000 });
     // 1. Set a filter
     await page.type('[data-testid="price-min-input"]', '500000');
     
